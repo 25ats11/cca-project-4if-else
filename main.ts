@@ -1,5 +1,5 @@
 let _1 = 0
-input.onButtonPressed(Button.A, function () {
+input.onGesture(Gesture.Shake, function () {
     if (_1 > 50) {
         basic.showString("study")
     } else {
