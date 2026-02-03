@@ -1,9 +1,9 @@
 let _1 = 0
 input.onGesture(Gesture.Shake, function () {
     if (_1 > 50) {
-        basic.showString("study")
+        basic.showIcon(IconNames.Sad)
     } else {
-        basic.showString("play")
+        basic.showIcon(IconNames.Happy)
     }
 })
 basic.forever(function () {
